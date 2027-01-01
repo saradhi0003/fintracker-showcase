@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FinTracker · public showcase</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="banner">Demo with synthetic sample data only. No real accounts, transactions or balances. Nothing leaves your browser.</div>
+  <header class="top">
+    <div>
+      <h1>FinTracker</h1>
+      <p class="muted">Personal finance analyzer · public showcase</p>
+    </div>
+    <nav id="tabs" class="tabs" aria-label="Sections">
+      <button data-tab="overview" class="active">Overview</button>
+      <button data-tab="transactions">Transactions</button>
+      <button data-tab="review">Review</button>
+      <button data-tab="upload">Upload</button>
+      <button data-tab="coach">Coach</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="overview" class="tab">
+      <div class="cards" id="nw-cards"></div>
+      <div class="grid2">
+        <div class="panel"><h2>Monthly cash flow</h2><div id="cashflow"></div></div>
+        <div class="panel"><h2>Spending by category <span class="muted" id="cat-month"></span></h2><div id="bycat"></div></div>
+      </div>
+      <div class="grid2">
+        <div class="panel"><h2>Accounts</h2><table id="accounts"></table></div>
+        <div class="panel"><h2>Investments, assets and liabilities</h2><table id="holdings"></table></div>
+      </div>
+    </section>
+
+    <section id="transactions" class="tab hidden">
+      <div class="panel">
+        <div class="row"><h2>Transactions</h2>
+          <input id="search" type="search" placeholder="Search merchant or category" aria-label="Search transactions" />
+        </div>
+        <table id="txns"></table>
+      </div>
+    </section>
+
+    <section id="review" class="tab hidden">
+      <div class="panel">
+        <h2>Review</h2>
+        <p class="muted">Transactions the categorizer could not place. Pick a category once and merchant memory applies it to every matching transaction.</p>
+        <div id="review-list"></div>
+      </div>
+    </section>
+
+    <section id="upload" class="tab hidden">
+      <div class="panel">
+        <h2>Upload a statement (demo)</h2>
+        <p class="muted">Load the built-in sample CSV, or choose your own CSV with columns <code>date,description,amount</code> (negative amounts are spending). Parsing happens in your browser.</p>
+        <div class="row">
+          <button id="load-sample" class="primary">Load sample statement</button>
+          <input id="file" type="file" accept=".csv,text/csv" aria-label="Choose a CSV file" />
+        </div>
+        <table id="upload-result"></table>
+      </div>
+    </section>
+
+    <section id="coach" class="tab hidden">
+      <div class="panel">
+        <h2>Coach</h2>
+        <p class="muted">A rule-based demo coach. It answers only from figures computed on the sample data. The private app uses an on-device model for this.</p>
+        <div id="chat" class="chat"></div>
+        <form id="ask" class="row">
+          <input id="question" type="text" placeholder="What is my net worth?" aria-label="Ask the coach" autocomplete="off" />
+          <button class="primary" type="submit">Ask</button>
+        </form>
+        <div class="chips" id="suggestions"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="muted">FinTracker public showcase · synthetic data · MIT License</footer>
+
+  <script src="data/sample-data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
