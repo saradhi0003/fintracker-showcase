@@ -18,7 +18,7 @@ This showcase is meant to be opened locally (see [Quickstart](#quickstart)). Git
 
 [![Walkthrough poster](docs/demo/walkthrough-poster.png)](https://github.com/saradhi0003/fintracker-showcase/blob/main/docs/demo/walkthrough.mp4)
 
-Recorded from the public demo (synthetic data). It shows the overview of net worth, monthly cash flow and spending by category, sample transactions, the review list, loading the built-in sample statement, and the coach answering from the sample figures.
+This walkthrough was recorded from the showcase app running locally with synthetic data. It shows the overview of net worth, monthly cash flow and spending by category, sample transactions, the review list, loading the built-in sample statement, and the coach answering from the sample figures.
 
 ## The idea / problem
 
@@ -133,7 +133,6 @@ See [SECURITY.md](SECURITY.md) for how to report a vulnerability.
 
 - Keep this public-safe showcase accurate to the private app's high-level behavior
 - Publish a live demo of this showcase on synthetic data (coming soon)
-- Record a walkthrough of the real app for the placeholder above
 - The private app's next public step, as stated on the one-pager: a public demo on synthetic data that anyone can try without an account
 
 ## One-pager
