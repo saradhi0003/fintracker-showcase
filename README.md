@@ -14,7 +14,11 @@ This showcase is meant to be opened locally (see [Quickstart](#quickstart)). Git
 
 ![FinTracker demo overview with synthetic sample data](docs/screenshot.png)
 
-<!-- walkthrough: pending real-app recording -->
+## Walkthrough
+
+[![Walkthrough poster](docs/demo/walkthrough-poster.png)](https://github.com/saradhi0003/fintracker-showcase/blob/main/docs/demo/walkthrough.mp4)
+
+Recorded from the public demo (synthetic data). It shows the overview of net worth, monthly cash flow and spending by category, sample transactions, the review list, loading the built-in sample statement, and the coach answering from the sample figures.
 
 ## The idea / problem
 
